@@ -32,7 +32,7 @@ export default function Services() {
   return (
     <ul className="services">
       {services.map(({ icon: Icon, title, desc, seen }) => (
-        <li key={title} className="bracket bracket--live service">
+        <li key={title} className="bracket service">
           <span className="service__icon" aria-hidden="true">
             <Icon size={20} strokeWidth={1.75} />
           </span>

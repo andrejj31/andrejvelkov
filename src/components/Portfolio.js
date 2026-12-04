@@ -4,6 +4,14 @@ import ZoomImage from "./ZoomImage";
 
 const img = (path) => `${process.env.PUBLIC_URL}/${path}`;
 
+const stack = [
+  { file: "nextjs.svg", name: "Next.js" },
+  { file: "react.svg", name: "React" },
+  { file: "spring.svg", name: "Spring Boot" },
+  { file: "postgres.svg", name: "PostgreSQL" },
+  { file: "docker.svg", name: "Docker" },
+];
+
 function Loyo() {
   return (
     <article className="outline project project--featured" id="loyo" aria-labelledby="loyo-title">
@@ -22,20 +30,16 @@ function Loyo() {
 
       <div className="screens">
         <figure className="screen screen--landing">
-          <ZoomImage src={img("loyo/landing.jpg")} alt="Loyo landing page hero over a map of Skopje" caption="Loyo: Landing page" loading="lazy" />
-          <figcaption>Landing page</figcaption>
+          <ZoomImage src={img("loyo/landing.jpg")} alt="Loyo landing page hero over a map of Skopje" loading="lazy" />
         </figure>
         <figure className="screen screen--wallet">
-          <ZoomImage src={img("loyo/home.jpg")} alt="Loyo customer app home page with nearby cafés and bakeries" caption="Loyo: Customer app" loading="lazy" />
-          <figcaption>Customer app</figcaption>
+          <ZoomImage src={img("loyo/home.jpg")} alt="Loyo customer app home page with search, categories and a list of cafés and bakeries" loading="lazy" />
         </figure>
         <figure className="screen screen--crm">
-          <ZoomImage src={img("loyo/business.jpg")} alt="Loyo CRM business profile for a café, with cover photo, description and gallery" caption="Loyo: Business profile in the CRM" loading="lazy" />
-          <figcaption>Business profile in the CRM</figcaption>
+          <ZoomImage src={img("loyo/business.jpg")} alt="Loyo CRM business profile for a café, with cover photo, description and gallery" loading="lazy" />
         </figure>
         <figure className="screen screen--code">
-          <ZoomImage src={img("loyo/code.jpg")} alt="Loyo customer app showing the personal QR code" caption="Loyo: Personal code" loading="lazy" />
-          <figcaption>Personal code</figcaption>
+          <ZoomImage src={img("loyo/code.jpg")} alt="Loyo customer app showing the personal QR code" loading="lazy" />
         </figure>
       </div>
 
@@ -48,13 +52,21 @@ function Loyo() {
           <dt>Built</dt>
           <dd>
             Landing page with a map of Skopje. CRM with a cashier QR scanner,
-            rewards and staff. Customer app with a personal QR code. Spring Boot API with JWT auth,
-            refresh-token rotation and integration tests.
+            rewards and staff. Customer app with a personal QR code. Spring Boot API with JWT auth.
           </dd>
         </div>
         <div>
           <dt>Stack</dt>
-          <dd>Next.js, React, Spring Boot, PostgreSQL, Docker</dd>
+          <dd>
+            <ul className="stack">
+              {stack.map(({ file, name }) => (
+                <li key={name}>
+                  <img src={img(`icons/${file}`)} alt="" width="20" height="20" />
+                  {name}
+                </li>
+              ))}
+            </ul>
+          </dd>
         </div>
       </dl>
     </article>

@@ -18,8 +18,8 @@ export default function AboutMe() {
 
       <div className="about__right">
         <p>
-          I take a project the whole way: the design, the frontend, the API and
-          the database, and the admin tools that let the client manage it
+          I take a project the whole way: the design, the frontend, the API,
+          the database and the admin tools that let the client manage it
           without me. I work mostly with JavaScript, React and Spring Boot, and
           also use Node.js, MongoDB and CI/CD workflows.
         </p>
