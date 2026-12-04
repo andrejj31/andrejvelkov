@@ -12,7 +12,7 @@ export default function AboutMe() {
     <div className="about">
       <div className="about__left">
         <p className="about__statement">
-          Driven by full-stack development and a love for basketball.
+          Driven by code and a love for basketball.
         </p>
       </div>
 
